@@ -1,0 +1,33 @@
+# Virtual Environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# Django uploads
+media/
+
+# Static files
+staticfiles/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Chroma Vector DB
+chroma_db/
+
+# Uploaded documents
+uploads/
+
+# React
+node_modules/
+dist/
+build/
