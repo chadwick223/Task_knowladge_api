@@ -40,6 +40,7 @@ class CustomUser(AbstractBaseUser, PermissionsMixin):
 class ActivityLog(models.Model):
     ACTION_CHOICES = [
         ('LOGIN', 'LOGIN'),
+        ('TASK_CREATED', 'TASK_CREATED'),
         ('TASK_UPDATED', 'TASK_UPDATED'),
         ('DOC_UPLOADED', 'DOC_UPLOADED'),
         ('SEARCHED', 'SEARCHED'),
