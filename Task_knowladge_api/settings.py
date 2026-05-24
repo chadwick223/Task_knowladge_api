@@ -40,6 +40,11 @@ INSTALLED_APPS = [
     'django_filters',
     'rest_framework',
     'corsheaders',
+    'auth_app',
+    'tasks',
+    'documents',
+    'analytics',
+    'search',
 
 ]
 
@@ -134,3 +139,5 @@ REST_FRAMEWORK = {
     ]
 }
 ALLOWED_HOSTS = ["*"]
+
+AUTH_USER_MODEL = 'auth_app.CustomUser'
